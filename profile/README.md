@@ -75,7 +75,7 @@ Model numbers are printed on the product label, packaging, or user manual. Produ
 
 | Product | Picture | Model | Description | Documentation |
 | --- | --- | --- | --- | --- |
-| Home Assistant Box | <img src="images/Home%20Assistant%20Box HA70.jpg" alt="Box" width="180"> | `HA70` | Home Assistant box with selected accessories for getting started | [Please wait for documentation](https://github.com/Besisglas) |
+| Home Assistant Box | <img src="images/Home%20Assistant%20Box HA70.jpg" alt="Box" width="180"> | `HA70` | Home Assistant box with selected accessories for getting started | [View documentation](https://github.com/Besisglas/HomeAssistant-Box) |
 
 ## Common Guides
 
