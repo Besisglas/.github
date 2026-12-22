@@ -20,11 +20,11 @@
 
 # Besisglas
 
-### Zigbee Products · Home Assistant Solutions · Product Support
+### Zigbee Devices · Smart Home Gateways · OEM & ODM Solutions
 
-Practical Zigbee products and clear documentation for open, flexible smart homes.
+Zigbee sensors, smart home gateways, and customizable hardware solutions for brands, distributors, and system integrators worldwide.
 
-[Product Documentation](#product-documentation) · [Common Guides](#common-guides) · [Get Support](#get-support)
+[Explore Products](#product-documentation) · [OEM & ODM Services](#oem--odm-services) · [Business Inquiries](#business-inquiries) · [Technical Support](#get-support)
 
 </div>
 
@@ -102,6 +102,46 @@ Individual product repositories distinguish compatibility using the following te
 - **Not Supported** — Known to be incompatible or missing required functionality.
 
 For the most accurate information, always use the compatibility table in the repository for your exact model.
+
+## OEM & ODM Services
+
+**Looking for a Zigbee device manufacturer or a custom smart home gateway solution?**
+
+Besisglas welcomes international OEM and ODM inquiries from **smart home brands, distributors, e-commerce sellers, system integrators, and product development teams**. We offer standard Zigbee products as starting points for private-label projects and can evaluate custom hardware, industrial design, firmware, and system integration requirements.
+
+### What We Can Customize
+
+| Service | Typical Scope |
+| --- | --- |
+| **OEM / Private Label** | Your brand and logo, product markings, packaging, labels, multilingual manuals, and tailored product bundles |
+| **ODM / New Hardware** | New sensor and gateway designs, PCB revisions, processor and memory choices, power architecture, wireless interfaces, and peripheral integration |
+| **Product & Enclosure Design** | Custom appearance, enclosure dimensions, colors, materials, mounting methods, connector placement, and mechanical modifications |
+| **Firmware & Software Integration** | Zigbee firmware requirements, reporting behavior, gateway interoperability, embedded software, and hardware-specific Home Assistant integration where feasible |
+| **Prototype to Production** | Requirements evaluation, prototyping, validation, compatibility and functional testing, pilot production, and manufacturing coordination |
+
+### Product Categories
+
+- **Zigbee Sensors:** temperature and humidity, human presence, door/window contact, water leak, and related sensing products.
+- **Zigbee Connectivity:** USB coordinators, repeaters, and custom gateway solutions.
+- **Home Assistant Solutions:** ready-to-use hosts, starter kits, and customized hardware/software configurations.
+- **New Product Development:** discuss your own concept, reference design, target platform, or enclosure requirements.
+
+Explore our [Zigbee temperature & humidity sensor family](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor) and [Home Assistant HA70 kit](https://github.com/Besisglas/HomeAssistant-Box) for examples of documented products and customization directions.
+
+**Project terms are discussed individually.** Technical feasibility, minimum order quantity (MOQ), tooling/NRE fees, samples, lead time, custom firmware scope, and applicable certifications depend on the requirements. No specific certification or integration is implied for an unverified custom design.
+
+### How to Start a Project
+
+Send us your **product idea or reference photos**, target market, required functions, preferred hardware or software platform, estimated quantity, and target schedule. We can then discuss feasibility, proposed scope, and next steps.
+
+## Business Inquiries
+
+**OEM / ODM · Wholesale · Distribution · Custom Product Development**
+
+**Email:** [besisglas_support@proton.me](mailto:besisglas_support@proton.me)  
+**Phone / International:** +86 17771003780
+
+We welcome inquiries in English. For retail product issues or Amazon order assistance, please use the support channels described in [Get Support](#get-support).
 
 ## Get Support
 
