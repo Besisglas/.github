@@ -47,9 +47,9 @@ Model numbers are printed on the product label, packaging, or user manual. Produ
 
 | Product | Picture | Model | Main Feature | Documentation |
 | --- | --- | --- | --- | --- |
-| Zigbee Temperature & Humidity Sensor | <img src="images/Zigbee%20Temperature%20&%20Humidity%20Sensor.png" alt="Sensor" width="180"> | `TH01` | Slim, AAA-powered environmental sensor | [View documentation]([https://github.com/Besisglas](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor)) |
-| Zigbee Temperature & Humidity Sensor with Display | <img src="images/Zigbee%20Temperature%20&%20Humidity%20Sensor%20With%20Display.png" alt="Sensor" width="180"> | `TH01` | Local temperature and humidity display | [View documentation]([https://github.com/Besisglas](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor)) |
-| Zigbee Temperature & Humidity Sensor with Round | <img src="images/Round_Temperature_Sensor_Front_Transparent_2000x2000.png" alt="Sensor" width="180"> | `TH01` | Compact, round, screen-free | [View documentation]([https://github.com/Besisglas](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor)) |
+| Zigbee Temperature & Humidity Sensor | <img src="images/Zigbee%20Temperature%20&%20Humidity%20Sensor.png" alt="Sensor" width="180"> | `TH01` | Slim, AAA-powered environmental sensor | [View documentation](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor) |
+| Zigbee Temperature & Humidity Sensor with Display | <img src="images/Zigbee%20Temperature%20&%20Humidity%20Sensor%20With%20Display.png" alt="Sensor" width="180"> | `TH01` | Local temperature and humidity display | [View documentation](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor) |
+| Zigbee Temperature & Humidity Sensor with Round | <img src="images/Round_Temperature_Sensor_Front_Transparent_2000x2000.png" alt="Sensor" width="180"> | `TH01` | Compact, round, screen-free | [View documentation](https://github.com/Besisglas/Zigbee-Temperature-Humidity-Sensor) |
 
 ### Presence Sensors
 
